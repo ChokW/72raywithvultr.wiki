@@ -18,11 +18,7 @@
 
 ## V2ray 搭建流程
 · 服务器创建完成后, 打开电脑终端 (Terminal), 在终端内输入 ssh root@你的 ip 地址, 回车, 有提示 "yes/no" 内容时输入 yes; <br>
-· 输入 `wget -N --no-check-certificate https://raw.githubusercontent.com/KiriKira/v2ray.fun/kiriMod/install.sh && bash install.sh` 回车, 然后根据提示操作即可, 注: <br>
-    1. -> "传输协议" 使用默认的TCP协议; <br>
-    2. -> "端口号":自定义; <br>
-    3. -> "广告拦截": N 不开启; <br>
-    4. -> "配置 Shadowsocks": N 不配置 <br>
-    5. -> 回车等待创建完成 <br>
+· 输入 `bash <(curl -L -s https://install.direct/go.sh)
+` 回车, 然后根据提示操作即可, 
  
  
