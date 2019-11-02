@@ -18,7 +18,13 @@
 
 ## V2ray 搭建流程
 · 服务器创建完成后, 打开电脑终端 (Terminal), 在终端内输入 ssh root@你的 ip 地址, 回车, 有提示 "yes/no" 内容时输入 yes; <br>
-· 输入 `bash <(curl -L -s https://install.direct/go.sh)
-` 回车, 然后根据提示操作即可, 
+输入 `bash <(curl -L -s https://install.direct/go.sh)
+` 回车, 然后根据提示操作即可, <br>
+运行结束保存展示的 PORT 和 UUID , 然后输入 `systemctl start v2ray` 回车, 运行 v2ray 即可. <br>
+
+## 使用 V2ray 
+
+
+
  
  
