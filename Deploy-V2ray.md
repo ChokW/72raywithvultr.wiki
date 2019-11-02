@@ -21,6 +21,7 @@
 输入 `bash <(curl -L -s https://install.direct/go.sh)
 ` 回车, 然后根据提示操作即可, <br>
 运行结束保存展示的 PORT 和 UUID , 然后输入 `systemctl start v2ray` 回车, 运行 v2ray 即可. <br>
+![](https://yuan.ga/wp-content/uploads/2017/11/v2ray-install.png)<br>
 
 ## 使用 V2ray 
 
