@@ -30,7 +30,10 @@
 ------------------
 # 恰饭区域
 *  Vultr 限定活动 <br>
-![](https://s2.ax1x.com/2020/01/16/lvTHMt.png)<br>
+
+**注册就送 $ 100, 数量有限先到先得**
+
+[![](https://s2.ax1x.com/2020/01/16/lvTHMt.png)](https://www.vultr.com/?ref=8374363-6G)<br>
 
 ------------------
 
