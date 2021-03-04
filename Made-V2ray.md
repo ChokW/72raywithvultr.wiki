@@ -39,12 +39,17 @@
 
 ### V2ray 搭建流程
 * 服务器创建完成后, 打开电脑终端 (Terminal), 在终端内输入 ssh root@你的 ip 地址, 回车, 有提示 "yes/no" 内容时输入 yes; <br>
-输入 `bash <(curl -L -s https://install.direct/go.sh)
+输入 `source <(curl -sL https://multi.netlify.app/v2ray.sh) --zh`
 ` 回车, 然后根据提示操作即可, <br>
 
-* 运行结束保存展示的 PORT 和 UUID , 然后输入 `systemctl start v2ray` 回车, 运行 v2ray 即可. <br>
+* 运行结束保存展示的信息<br>
+![](https://camo.githubusercontent.com/4b5edd6d5048ea62e90bb25fe3313d018afc73a53a639ad5b2f6e88d87dba029/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f416c76696e393939392f5041432f76327261792f76327261792d322d322e504e47)
+<br>
 
-![](https://yuan.ga/wp-content/uploads/2017/11/v2ray-install.png)<br>
+* 安装完 v2ray 后输入代码安装加速插件 `wget -N --no-check-certificate "https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh"
+chmod +x tcp.sh
+./tcp.sh` 回车, 运行脚本.
+![](https://camo.githubusercontent.com/e6d49f52edd130193d5f52e1da0ca2052ab56fa0091b04531645b38246f31459/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f416c76696e393939392f706163322f76756c74722f6e6577626272312e6a7067)
 
 ------------------
 
