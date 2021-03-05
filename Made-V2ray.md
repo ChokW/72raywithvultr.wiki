@@ -46,7 +46,7 @@
 ![](https://camo.githubusercontent.com/4b5edd6d5048ea62e90bb25fe3313d018afc73a53a639ad5b2f6e88d87dba029/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f416c76696e393939392f5041432f76327261792f76327261792d322d322e504e47)
 <br>
 
-* 安装完 v2ray 后输入代码安装加速插件 `wget -N --no-check-certificate "https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh"` 
+* 安装完 v2ray 后输入代码安装加速插件 `wget -N --no-check-certificate "https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh" ` 
 <br> `chmod +x tcp.sh` <br> `./tcp.sh` <br>回车, 运行脚本. <br>
 ![](https://camo.githubusercontent.com/e6d49f52edd130193d5f52e1da0ca2052ab56fa0091b04531645b38246f31459/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f416c76696e393939392f706163322f76756c74722f6e6577626272312e6a7067)
 
